@@ -243,13 +243,16 @@ html{scroll-behavior:auto}
 .chips span{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.85rem;color:var(--mute);background:rgba(11,22,38,.5)}
 .chips .g:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sand)}
 .chips #clk{font-variant-numeric:tabular-nums}
-.shore{position:relative;margin:0 calc(50% - 50vw);min-height:min(92vh,860px);display:grid;align-items:end;overflow:hidden;isolation:isolate}
+.shore{position:relative;margin:0 calc(50% - 50vw);min-height:min(94vh,880px);display:grid;align-items:start;overflow:hidden;background:var(--bg)}
 .shore picture,.shore img{position:absolute;inset:0;width:100%;height:100%}
-.shore img{object-fit:cover;object-position:62% 60%;mix-blend-mode:lighten;filter:saturate(.9) contrast(1.05);-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 70%,transparent 100%);transform:scale(1.06) translateY(var(--sy,0px));will-change:transform}
-.shore .wrap{position:relative;z-index:1;width:100%;padding-bottom:clamp(60px,10vh,120px)}
-.shore .copy{max-width:min(520px,52%)}
+.shore img{object-fit:cover;object-position:62% 62%;mix-blend-mode:lighten;filter:saturate(.92) contrast(1.04);transform:scale(1.06) translateY(var(--sy,0px));will-change:transform}
+.shore:before,.shore:after{content:"";position:absolute;left:0;right:0;z-index:1;pointer-events:none}
+.shore:before{top:0;height:30%;background:linear-gradient(var(--bg),rgba(11,22,38,0))}
+.shore:after{bottom:0;height:46%;background:linear-gradient(rgba(11,22,38,0),rgba(11,22,38,.72) 45%,var(--bg))}
+.shore .wrap{position:relative;z-index:2;width:100%;padding-top:clamp(120px,20vh,210px);padding-bottom:60px}
+.shore .copy{max-width:min(540px,50%)}
 .shore h2{font-weight:700;font-size:clamp(2.6rem,6.4vw,5.4rem);line-height:.95;letter-spacing:-.045em;max-width:none}
-.shore p{color:var(--ink);opacity:.82;margin-top:22px;max-width:44ch;font-size:1.08rem}
+.shore p{color:var(--ink);opacity:.86;margin-top:22px;max-width:44ch;font-size:1.08rem}
 .shore small{display:block;margin-top:26px;color:var(--mute);font-size:.85rem}
 .label{display:block;font-size:.92rem;font-weight:500;color:var(--sand);letter-spacing:.01em}
 .slot{position:relative;display:grid;place-content:center;gap:6px;min-height:220px;padding:22px;border:7px solid transparent;border-radius:1.1rem;background:linear-gradient(var(--deep),var(--deep)) padding-box,repeating-linear-gradient(-45deg,#e23b33 0 12px,#fff 12px 24px) border-box;text-align:center}
@@ -273,9 +276,10 @@ html{scroll-behavior:auto}
 .row .res{display:inline-block;margin-top:16px;padding:6px 14px;border-radius:999px;border:1px solid rgba(217,194,154,.45);color:var(--sand);font-size:.85rem}
 @media(max-width:860px){
 .shore{min-height:auto;display:block}
-.shore picture,.shore img{position:relative;height:auto;aspect-ratio:4/3.4}
-.shore img{object-position:82% 60%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 72%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 72%,transparent 100%);transform:none}
-.shore .wrap{margin-top:-90px;padding-bottom:20px}
+.shore picture,.shore img{position:relative;height:auto;aspect-ratio:4/3.6}
+.shore img{object-position:84% 60%;transform:none}
+.shore:after{height:40%}
+.shore .wrap{margin-top:-120px;padding-top:0;padding-bottom:12px}
 .shore .copy{max-width:none}
 .facts div{grid-template-columns:1fr}
 .row{grid-template-columns:1fr}
@@ -283,6 +287,7 @@ html{scroll-behavior:auto}
 .slot.tall{min-height:260px}
 }
 @media print{.slot{display:none}}
+section.about{padding-top:clamp(16px,3vw,40px)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Tanmay Angarkar","jobTitle":"AI/ML Developer","email":"angarkartanmay@gmail.com","alumniOf":{"@type":"CollegeOrUniversity","name":"RV College of Engineering"},"address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressCountry":"IN"},"sameAs":["https://github.com/angarkartanmay-ops","https://www.linkedin.com/in/tanmay-angarkar-4b8a47319/","https://huggingface.co/Tanmay7697"]}</script>
 </head>
