@@ -279,8 +279,10 @@ html{scroll-behavior:auto}
 .shore{min-height:auto;display:block}
 .shore picture,.shore img{position:relative;height:auto;aspect-ratio:4/3.6}
 .shore img{object-position:84% 60%;transform:none}
-.shore:after{height:40%}
-.shore .wrap{margin-top:-120px;padding-top:0;padding-bottom:12px}
+.shore:after{display:none}
+.shore picture{display:block;position:relative}
+.shore picture:after{content:"";position:absolute;left:0;right:0;bottom:0;height:50%;background:linear-gradient(rgba(11,22,38,0),var(--bg));pointer-events:none}
+.shore .wrap{margin-top:-70px;padding-top:0;padding-bottom:12px}
 .shore .copy{max-width:none}
 .facts div{grid-template-columns:1fr}
 .row{grid-template-columns:1fr}
